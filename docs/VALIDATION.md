@@ -12,7 +12,7 @@ The following isolated candidates were tested against the upstream 0.2.14 develo
 
 - Decoder policy regression: one targeted Rust test passed, preserving the existing VA-API policy when the experimental H.264 opt-in is disabled.
 - Native H.264 VA-API encoder: one targeted hardware test passed, creating and decoding all 120 frames at 2560x1440 / 24 fps on the test machine. This does not establish support for HEVC, HDR or every VA-API device.
-- API/MCP bitrate controls: targeted verification of the independent candidate is pending.
+- API/MCP bitrate controls: one targeted API regression test passed, verifying default rate-control behavior and rejecting invalid targets. The independent candidate exposes the optional settings through MCP; full CI remains pending.
 
 The patches have not been submitted or accepted by the original maintainer. Full CI and branded-build qualification remain outstanding.
 
