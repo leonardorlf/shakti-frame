@@ -19,3 +19,7 @@ The original project documentation and packaging references are retained for pro
 - This snapshot preserves upstream source, licence, notices and attribution, and adds independent identity, isolated configuration namespace, disabled automatic release discovery and inactive upstream workflow references. Original engine and project-format names are retained where compatibility requires them. Upstream name and logo remain upstream marks, not this project’s branding.
 
 Build prerequisites and source layout: [src/README.md](src/README.md). Use pinned Rust and FFmpeg 7+ development libraries; build in a separate test environment. See original [LICENSING.md](LICENSING.md), [LICENSE](LICENSE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [TRADEMARK.md](TRADEMARK.md) and [UPSTREAM_README.md](UPSTREAM_README.md). No commercial licence is granted. No editor binaries are distributed. The original bundled fonts and ONNX model assets are retained with their third-party notices and licenses; other models are downloaded on demand by the original engine. Upstream workflows are retained as inactive reference material, not enabled for this fork.
+
+## Validation evidence
+
+See [Validation status](docs/VALIDATION.md) for the locally measured prototype results, isolated upstream regression tests, and remaining limitations. This preview is intended for technical review, not production deployment.
